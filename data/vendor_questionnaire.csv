@@ -1,0 +1,17 @@
+question_id,category,question,weight,guidance
+Q01,Access Control,Does the vendor enforce multi-factor authentication for all administrative access to its systems?,3,Ask for a screenshot or configuration export showing MFA enforcement for admin roles.
+Q02,Access Control,Are user access rights reviewed at least every six months and removed on termination?,2,Request the latest access review report and a sample of leaver evidence.
+Q03,Data Protection,Is customer data encrypted at rest using industry-standard encryption (for example AES-256)?,3,Request the encryption standard and key management summary for the relevant service.
+Q04,Data Protection,Is data encrypted in transit using TLS 1.2 or higher?,3,Confirm TLS configuration for public endpoints and API integrations.
+Q05,Data Protection,Does the vendor have a documented data retention and secure disposal policy?,2,Request the retention schedule and a sample deletion certificate.
+Q06,Data Protection,Is data stored or processed only in approved locations with no undocumented cross-border transfers?,2,Compare the data residency statement with Nexora's customer contracts and privacy notice.
+Q07,Security Governance,Does the vendor hold a current independent assurance report (ISO 27001 certificate or SOC 2 Type II)?,3,Check the certificate scope and report period. Confirm no material exceptions.
+Q08,Security Governance,Is there a named executive owner accountable for information security?,1,Request the security organisation chart or the latest assurance report.
+Q09,Vulnerability Management,Does the vendor run authenticated vulnerability scans at least monthly and track remediation against SLA?,3,Request a sample vulnerability report and the remediation SLA.
+Q10,Vulnerability Management,Are critical vulnerabilities remediated within 30 days of identification?,2,Request remediation metrics for the last two quarters.
+Q11,Incident Response,Does the vendor have a documented and tested incident response plan?,3,Request the incident response plan summary and the date of the last test.
+Q12,Incident Response,Does the vendor notify customers of security incidents within 24 hours of confirmation?,2,Confirm the clause exists in the contract or security addendum.
+Q13,Business Continuity,Is there a tested business continuity and disaster recovery plan with defined RTO/RPO?,3,Request the latest DR test result and the stated RTO and RPO.
+Q14,Supply Chain,Does the vendor assess the security posture of its own critical sub-processors?,2,Request the list of critical sub-processors and the assurance approach.
+Q15,Secure Development,Are secure coding practices and security testing applied before production releases?,2,Request the SDLC summary and evidence of SAST or penetration testing.
+Q16,Compliance & Privacy,Can the vendor provide evidence of GDPR or applicable privacy law compliance on request?,2,Confirm the data processing agreement is in place and the privacy contact is named.
